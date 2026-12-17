@@ -1,5 +1,18 @@
 # Changelog
 
+## Version 5.1.1
+
+- Fix the follow select in the SEO field, which stored an invalid value and did not show the saved
+  value in Nova 5.
+- Only accept follow types that are configured in `seo.follow_type_options`. Other values now give a
+  validation error.
+- Fix template-dependent fields that disappeared or rendered twice when multiple templates share the
+  same fields.
+
+Update notes: A page with a saved follow type that is not in `seo.follow_type_options` can only be
+saved after choosing a valid option. This includes invalid values stored by the follow select in
+earlier 5.x versions.
+
 ## Version 5.1.0
 
 - Add support for Laravel 12 by allowing `axn/laravel-eloquent-authorable` 7.x.
